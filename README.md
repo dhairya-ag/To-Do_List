@@ -10,7 +10,7 @@ A console-based To-Do List application built in Java using Object-Oriented Progr
 
 ## How to Run
 1. Clone the repository:
-   git clone https://github.com/dhairya-ag/project
+   git clone https://github.com/dhairya-ag/To-Do_List
 
 2. Navigate to the project directory and compile:
    javac Task.java ToDoList.java Main.java
