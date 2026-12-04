@@ -12,9 +12,14 @@ public class ToDoList {
         tasks.add(new Task(title, description));
     }
 
+    public boolean isEmpty() {
+        return tasks.isEmpty();
+    }
+
     public void removeTask(int index) {
         if (index >= 0 && index < tasks.size()) {
             tasks.remove(index);
+            System.out.println("Task removed.");
         } else {
             System.out.println("Invalid task number.");
         }
@@ -23,6 +28,7 @@ public class ToDoList {
     public void markTaskDone(int index) {
         if (index >= 0 && index < tasks.size()) {
             tasks.get(index).markDone();
+            System.out.println("Task marked as done.");
         } else {
             System.out.println("Invalid task number.");
         }
